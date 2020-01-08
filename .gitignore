@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+*.db
+.pytest_cache/
+*.log
+data/*.csv
+*.h5
+*.pkl
+*.joblib
+.ipynb_checkpoints/
