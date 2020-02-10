@@ -1,0 +1,1 @@
+- 2020-02-10: Improve error handling
