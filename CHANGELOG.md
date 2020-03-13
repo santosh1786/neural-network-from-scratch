@@ -1,2 +1,3 @@
 - 2020-02-10: Improve error handling
 - 2020-02-24: Add type hints
+- 2020-03-13: Add type hints
